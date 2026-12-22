@@ -16,9 +16,10 @@
 - White: `#ffffff`
 
 ## Typography
-- Display: Tajawal ExtraBold
-- Body: Cairo
-- Large headlines use compact line heights and tight tracking
+- Display: Tajawal, with bold weights for Arabic headings
+- Body: Cairo, with a legible 16px minimum and relaxed line spacing
+- Fluid type sizes adapt to laptop and desktop viewports
+- Original template artwork stays within its source width to avoid enlarging raster text
 - Section titles include a small blue square-kicker rule
 
 ## Layout
