@@ -58,7 +58,7 @@ h1, h2, h3, h4 { font-family: var(--font-display); }
 }
 .quick-brand { display: flex; align-items: center; gap: 11px; text-decoration: none; }
 .official-logo {
-  width: 82px;
+  width: 180px;
   height: 82px;
   display: block;
   object-fit: contain;
@@ -940,7 +940,7 @@ main {
   .brand-symbol { width:44px;height:44px; }
   .brand-copy strong { font-size:16px; }
   .brand-copy small { font-size:8px; }
-  .official-logo { width:62px;height:62px; }
+  .official-logo { width:124px;height:56px; }
   .menu-toggle {
     display:grid;
     width:42px;
